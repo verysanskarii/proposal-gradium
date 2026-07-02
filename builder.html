@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Proposal Intake</title>
+    <link rel="stylesheet" href="./builder.css?v=7" />
+  </head>
+  <body>
+    <main class="builder">
+      <header class="builder-hero">
+        <p>Proposal intake</p>
+        <h1>Build a company preview</h1>
+        <span>Fill what you know, leave the rest blank. The preview uses only the visible fields; rough notes are kept as context.</span>
+      </header>
+
+      <form id="proposal-form" class="builder-form">
+        <section>
+          <h2>Basics</h2>
+          <div class="grid two">
+            <label>
+              Your name
+              <input name="profileName" value="Sanskar" />
+            </label>
+            <label>
+              Company name
+              <input name="companyName" value="ACME Corp" />
+            </label>
+            <label>
+              Short company name
+              <input name="companyShortName" value="ACME" />
+            </label>
+            <label>
+              CTA type
+              <select name="ctaType">
+                <option value="freelance">Freelance / project</option>
+                <option value="job">Job / role</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Optional intro line under the title
+            <textarea name="companyIntro" placeholder="Only add this if you want a short line to appear under Sanskar x Company."></textarea>
+          </label>
+        </section>
+
+        <section>
+          <h2>Links</h2>
+          <div class="grid two">
+            <label>
+              Unlisted YouTube URL
+              <input name="youtubeUrl" placeholder="https://youtu.be/..." />
+            </label>
+            <label>
+              Email
+              <input name="email" placeholder="you@example.com" />
+            </label>
+            <label>
+              Calendar link
+              <input name="calendarUrl" placeholder="https://cal.com/..." />
+            </label>
+            <label>
+              Video poster image optional
+              <input name="posterImage" placeholder="./assets/video-poster.png" />
+            </label>
+          </div>
+        </section>
+
+        <section>
+          <h2>Ideas</h2>
+          <p class="section-note">Each idea becomes one full-width expandable row. Add multiple image paths or URLs by putting one on each line.</p>
+          <div id="idea-inputs" class="idea-inputs"></div>
+          <div class="inline-actions">
+            <button type="button" id="add-idea">Add idea</button>
+          </div>
+        </section>
+
+        <section>
+          <h2>How I can help</h2>
+          <p class="section-note">These become the four white cards near the end. Keep each one short and concrete.</p>
+          <div id="help-inputs" class="grid two"></div>
+          <div class="inline-actions">
+            <button type="button" id="add-help">Add help card</button>
+          </div>
+        </section>
+
+        <section>
+          <h2>Relevant work</h2>
+          <div class="grid two">
+            <label>
+              Work links to consider
+              <textarea name="workLinks" placeholder="Portfolio links, demos, case studies, repos, past examples..."></textarea>
+            </label>
+            <label>
+              Proof, assets, or screenshots to add
+              <textarea name="proofAssets" placeholder="Screenshot names, image paths, Drive links, notes about visuals..."></textarea>
+            </label>
+          </div>
+        </section>
+
+        <section>
+          <h2>Raw context</h2>
+          <label>
+            Paste rough notes, company context, job description snippets, or anything I should know.
+            <textarea name="rawContext" class="large"></textarea>
+          </label>
+        </section>
+
+        <div class="actions">
+          <button type="submit">Preview proposal</button>
+          <button type="button" id="copy-json">Copy data</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+    </main>
+    <script src="./builder.js?v=7"></script>
+  </body>
+</html>
