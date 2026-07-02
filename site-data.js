@@ -66,12 +66,12 @@ window.PROPOSAL_DATA = {
       {
         title: "I Vibe Code",
         body:
-          "I have a BTech background from VIT Vellore, and I keep building things for work and for myself.\n\nRecent builds:\nwww.hackerrank.film\nhttps://tech-job-market.vercel.app/",
+          "I'm an engineer who got into marketing, so I can think through both the product and the story around it. I keep building things for work and for myself.\n\nRecent builds:\nwww.hackerrank.film\nhttps://tech-job-market.vercel.app/",
       },
       {
-        title: "Creative Campaigns",
+        title: "Developer Marketing",
         body:
-          "I like creating formats that feel internet-native and make people stop scrolling.\n\nOne example: we turned our AI Interviewer into a dating partner for a creator on X, and the video crossed 125k views overall.\nhttps://x.com/ohshinbhat/status/2067603117320085786",
+          "I've spent the last 5 years marketing to developers at HackerRank: building social channels, campaigns, creator-style formats, community programs, and developer-first stories.\n\nAcross HackerRank channels, I have helped build a following of 2 million developers and driven 40 million impressions.",
       },
     ],
   },
