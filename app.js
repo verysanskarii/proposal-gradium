@@ -38,6 +38,8 @@
   const attr = (value) => escapeHtml(value);
 
   const linkLabels = {
+    "https://gradium-voice-turing-test-production.up.railway.app/": "The Voice Turing Test",
+    "https://gradium-voice-turing-test-production.up.railway.app": "The Voice Turing Test",
     "https://voice-turing-test-production.up.railway.app/": "The Voice Turing Test",
     "https://voice-turing-test-production.up.railway.app": "The Voice Turing Test",
     "https://www.youtube.com/shorts/ETHUowuIuJQ": "Reference edit",

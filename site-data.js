@@ -27,8 +27,13 @@ window.PROPOSAL_DATA = {
     {
       title: "THE VOICE TURING TEST",
       summary:
-        "The best way to test if an AI voice sounds human? Make people guess.\n\nThe Voice Turing Test is an interactive demo where people listen to a voice and decide: human or AI.\n\nIt turns voice quality into a game, with two simple leaderboards: Best Detective for people who are great at spotting AI voices, and Most AI for voices that fool the most humans.\n\nTry it here: https://voice-turing-test-production.up.railway.app/",
-      images: [],
+        "The best way to test if an AI voice sounds human? Make people guess.\n\nThe Voice Turing Test is an interactive demo where people listen to a voice and decide: human or AI.\n\nIt turns voice quality into a game, with two simple leaderboards: Best Detective for people who are great at spotting AI voices, and Most AI for voices that fool the most humans.\n\nTry it here: https://gradium-voice-turing-test-production.up.railway.app/",
+      images: [
+        {
+          src: "./assets/gradium-voice-turing-test.png",
+          alt: "The Voice Turing Test powered by Gradium",
+        },
+      ],
     },
     {
       title: "FAMOUS VOICES",
