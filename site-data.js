@@ -76,7 +76,7 @@ window.PROPOSAL_DATA = {
       {
         title: "Developer Marketing",
         body:
-          "I've spent the last 5 years marketing to developers at HackerRank: building social channels, campaigns, creator-style formats, community programs, and developer-first stories.\n\nAcross HackerRank channels, I have helped build a following of 2 million developers and driven 40 million impressions.",
+          "In addition to growing social media communities, I also manage our campus ambassador community of developers across 260+ colleges globally.\n\nI've worked on developer events, hackathons, community programs, and formats that help technical audiences actually care.",
       },
     ],
   },
