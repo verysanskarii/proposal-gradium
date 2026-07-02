@@ -1,0 +1,23 @@
+{
+  "name": "proposal-gradium",
+  "version": "1.0.0",
+  "description": "Open `index.html` in a browser to preview the site.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/verysanskarii/proposal-gradium.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/verysanskarii/proposal-gradium/issues"
+  },
+  "homepage": "https://github.com/verysanskarii/proposal-gradium#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
