@@ -17,7 +17,7 @@ window.PROPOSAL_DATA = {
   video: {
     title: "Proposal walkthrough",
     description: "",
-    youtubeUrl: "",
+    youtubeUrl: "https://youtu.be/M_7f9Z5qtXI",
     embedUrl: "",
     localVideoUrl: "",
     posterImage: "",
